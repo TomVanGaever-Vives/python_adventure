@@ -3,7 +3,7 @@
 Een educatief programmeerspel om **Python** te leren, voor leerlingen van het **5e en 6e leerjaar** (10–12 jaar).
 De kinderen kennen al blokprogrammeren (Scratch, MakeCode); hier typen ze echte Python-code.
 
-- **Deel 1 – Grot-avontuur:** ontdekkingsreiziger Kai loopt over een rooster, verzamelt kristallen, springt over gaten en zoekt de uitgang. Elk commando wordt live geanimeerd.
+- **Deel 1 – Grot-avontuur:** ontdekkingsreiziger Bob loopt over een rooster, verzamelt kristallen, springt over gaten en zoekt de uitgang. Elk commando wordt live geanimeerd.
 - **Deel 2 – micro:bit-lab:** een virtuele micro:bit, aangestuurd met echte MicroPython (`from microbit import *`). Het programma kan je daarna als `.hex`-bestand op een **echte micro:bit** zetten.
 
 Alles draait in de browser als statische website (GitHub Pages):

@@ -118,8 +118,8 @@
   const levels = [
     {
       id: 'c1', chapter: 1, title: 'Eerste stappen',
-      story: 'Je held Kai is in een donkere grot beland. Gelukkig zie je de uitgang al!',
-      goal: 'Breng Kai naar de <b>uitgang</b> (de groene deur).',
+      story: 'Je held Bob is in een donkere grot beland. Gelukkig zie je de uitgang al!',
+      goal: 'Breng Bob naar de <b>uitgang</b> (de groene deur).',
       concept: {
         title: 'Een commando',
         html: 'Net zoals een blok in Scratch geef je in Python een <b>commando</b>. Je schrijft de naam, gevolgd door haakjes <code>()</code>. Elk commando komt op een nieuwe regel.',
@@ -128,7 +128,7 @@
       commands: ['move_right()'],
       starter: '# Klik op Start om je code uit te voeren\nmove_right()\n',
       maxLines: 4,
-      hints: ['Kai moet 4 vakjes naar rechts.', 'Schrijf 4 keer <code>move_right()</code>, elk op een eigen regel.'],
+      hints: ['Bob moet 4 vakjes naar rechts.', 'Schrijf 4 keer <code>move_right()</code>, elk op een eigen regel.'],
       maps: [[
         '#######',
         '#H...E#',
@@ -183,7 +183,7 @@
       goal: 'Spring over de <b>gaten</b> en bereik de uitgang.',
       concept: {
         title: 'Springen',
-        html: '<code>jump_right()</code> laat Kai één vakje overslaan: hij springt over het vakje naast hem en landt twee vakjes verder. Over een muur springen lukt niet!',
+        html: '<code>jump_right()</code> laat Bob één vakje overslaan: hij springt over het vakje naast hem en landt twee vakjes verder. Over een muur springen lukt niet!',
         example: 'jump_right()',
       },
       commands: ['move_right()', 'jump_right()'],
@@ -223,7 +223,7 @@
       goal: 'Raap de 2 kristallen op en vind de uitgang in het midden. Bonus: <b>maximaal 7 regels</b>.',
       concept: {
         title: 'Tellen',
-        html: 'Tel telkens hoeveel vakjes Kai in één richting moet lopen en gebruik dat getal als argument.',
+        html: 'Tel telkens hoeveel vakjes Bob in één richting moet lopen en gebruik dat getal als argument.',
         example: 'move_down(6)',
       },
       commands: ['move_right(3)', 'move_left(3)', 'move_up(3)', 'move_down(3)'],
@@ -253,7 +253,7 @@
       commands: [],
       starter: '',
       maxLines: 4,
-      hints: ['Tel eerst hoeveel vakjes Kai naar rechts moet tot vlak voor het gat.', 'Stappen, springen, naar beneden, en dan naar links naar de uitgang.'],
+      hints: ['Tel eerst hoeveel vakjes Bob naar rechts moet tot vlak voor het gat.', 'Stappen, springen, naar beneden, en dan naar links naar de uitgang.'],
       maps: [[
         '#########',
         '#H..O*###',
@@ -375,17 +375,17 @@
     },
     {
       id: 'c17', chapter: 7, title: 'Meet de gang',
-      story: 'Kai heeft een meetlint! De gang is telkens anders lang, en daarna moet Kai precies even ver terug.',
+      story: 'Bob heeft een meetlint! De gang is telkens anders lang, en daarna moet Bob precies even ver terug.',
       goal: 'Raap het kristal en bereik de uitgang op <b>alle 3 kaarten</b>. Bonus: <b>maximaal 4 regels</b>.',
       concept: {
         title: 'Een variabele',
-        html: 'Een <b>variabele</b> is een doosje met een naam waarin je iets bewaart. <code>afstand = distance_right()</code> meet hoeveel vakjes Kai naar rechts kan lopen en stopt dat getal in het doosje <code>afstand</code>. Later gebruik je de naam om het getal terug te halen.',
+        html: 'Een <b>variabele</b> is een doosje met een naam waarin je iets bewaart. <code>afstand = distance_right()</code> meet hoeveel vakjes Bob naar rechts kan lopen en stopt dat getal in het doosje <code>afstand</code>. Later gebruik je de naam om het getal terug te halen.',
         example: 'afstand = distance_right()\nmove_right(afstand)',
       },
       commands: ['afstand = distance_right()', 'move_right(afstand)', 'move_left(afstand)', 'move_down(2)', 'distance_right()'],
       starter: 'afstand = distance_right()\n',
       maxLines: 4,
-      hints: ['Meet eerst, en loop dan <code>move_right(afstand)</code>.', 'Na <code>move_down(2)</code> moet Kai even ver terug naar links: <code>move_left(afstand)</code>. Rechts meten lukt dan niet meer, maar het doosje onthoudt het getal!'],
+      hints: ['Meet eerst, en loop dan <code>move_right(afstand)</code>.', 'Na <code>move_down(2)</code> moet Bob even ver terug naar links: <code>move_left(afstand)</code>. Rechts meten lukt dan niet meer, maar het doosje onthoudt het getal!'],
       variantTip: 'meet de gang met <code>distance_right()</code> en onthoud het getal in een variabele.',
       maps: [uTurn(3), uTurn(5), uTurn(8)],
     },
@@ -401,12 +401,12 @@
       commands: ['stap = 1', 'for i in range(4):\n    ', 'move_right(stap)', 'move_down()', 'stap = stap + 1'],
       starter: 'stap = 1\n',
       maxLines: 5,
-      hints: ['De treden zijn 1, 2, 3 en 4 vakjes lang. Na elke trede gaat Kai 1 omlaag.', 'In een for-lus die 4 keer herhaalt: <code>move_right(stap)</code>, <code>move_down()</code>, <code>stap = stap + 1</code>.'],
+      hints: ['De treden zijn 1, 2, 3 en 4 vakjes lang. Na elke trede gaat Bob 1 omlaag.', 'In een for-lus die 4 keer herhaalt: <code>move_right(stap)</code>, <code>move_down()</code>, <code>stap = stap + 1</code>.'],
       maps: [pathMap('RDRRDRRRDRRRRD', [1, 4, 8, 13])],
     },
     {
       id: 'c19', chapter: 7, title: 'Dubbel zo ver',
-      story: 'De onderste gang is twee keer zo lang als de bovenste. Kan Kai rekenen?',
+      story: 'De onderste gang is twee keer zo lang als de bovenste. Kan Bob rekenen?',
       goal: 'Raap het kristal en bereik de uitgang op <b>alle 3 kaarten</b>. Bonus: <b>maximaal 4 regels</b>.',
       concept: {
         title: 'Rekenen met variabelen',
@@ -453,11 +453,11 @@
     },
     {
       id: 'c10', chapter: 4, title: 'Springen of lopen?',
-      story: 'De gaten liggen telkens op een andere plaats! Kai moet zelf kijken.',
+      story: 'De gaten liggen telkens op een andere plaats! Bob moet zelf kijken.',
       goal: 'Bereik de uitgang op <b>alle 3 kaarten</b> met dezelfde code. Bonus: <b>maximaal 5 regels</b>.',
       concept: {
         title: 'if / else',
-        html: 'Met <code>if</code> laat je Kai iets controleren. <code>hole_right()</code> is <code>True</code> (waar) als er rechts een gat is. Is het niet waar, dan wordt het <code>else</code>-deel uitgevoerd. Let op de dubbelpunten en de inspringing!',
+        html: 'Met <code>if</code> laat je Bob iets controleren. <code>hole_right()</code> is <code>True</code> (waar) als er rechts een gat is. Is het niet waar, dan wordt het <code>else</code>-deel uitgevoerd. Let op de dubbelpunten en de inspringing!',
         example: 'if hole_right():\n    jump_right()\nelse:\n    move_right(2)',
       },
       commands: ['for i in range(4):\n    ', 'if hole_right():\n    jump_right()\nelse:\n    move_right(2)', 'move_right(2)', 'jump_right()', 'hole_right()'],
@@ -476,7 +476,7 @@
       goal: 'Bereik de uitgang op <b>beide kaarten</b> met dezelfde code. Bonus: <b>maximaal 5 regels</b>.',
       concept: {
         title: 'Muren voelen',
-        html: '<code>wall_left()</code> is <code>True</code> als er links van Kai een muur is. Er zijn ook <code>wall_right()</code>, <code>wall_up()</code> en <code>wall_down()</code>.',
+        html: '<code>wall_left()</code> is <code>True</code> als er links van Bob een muur is. Er zijn ook <code>wall_right()</code>, <code>wall_up()</code> en <code>wall_down()</code>.',
         example: 'if wall_left():\n    move_right(2)\nelse:\n    move_left(2)',
       },
       commands: ['move_down(3)', 'if wall_left():\n    \nelse:\n    ', 'move_left(2)', 'move_right(2)', 'wall_left()'],
@@ -527,7 +527,7 @@
       goal: 'Bereik de uitgang op <b>alle 3 kaarten</b>. Bonus: <b>maximaal 2 regels</b>.',
       concept: {
         title: 'De while-lus',
-        html: 'Een <code>while</code>-lus herhaalt <b>zolang</b> iets waar is. <code>at_exit()</code> is waar als Kai bij de uitgang staat. <code>not</code> draait waar en niet-waar om. Dus: zolang Kai <i>niet</i> bij de uitgang is, stap verder.',
+        html: 'Een <code>while</code>-lus herhaalt <b>zolang</b> iets waar is. <code>at_exit()</code> is waar als Bob bij de uitgang staat. <code>not</code> draait waar en niet-waar om. Dus: zolang Bob <i>niet</i> bij de uitgang is, stap verder.',
         example: 'while not at_exit():\n    move_right()',
       },
       commands: ['while not at_exit():\n    ', 'move_right()', 'at_exit()'],
@@ -586,11 +586,11 @@
     },
     {
       id: 'c29', chapter: 5, title: 'De slimme verkenner', challenge: true,
-      story: 'Gangen, gaten en schachten: elke kaart is anders. Kai moet bij elk vakje zelf beslissen.',
+      story: 'Gangen, gaten en schachten: elke kaart is anders. Bob moet bij elk vakje zelf beslissen.',
       goal: 'Raap alle kristallen en bereik de uitgang op <b>alle 3 kaarten</b>. Bonus: <b>maximaal 7 regels</b>.',
       concept: {
         title: 'Drie keuzes in een while',
-        html: 'Zolang Kai niet bij de uitgang is: is er rechts een gat? Springen. Is er rechts een muur? Dan gaat de weg naar beneden. Anders: een stap naar rechts. Gebruik <code>if</code>, <code>elif</code> en <code>else</code> in de <code>while</code>-lus.',
+        html: 'Zolang Bob niet bij de uitgang is: is er rechts een gat? Springen. Is er rechts een muur? Dan gaat de weg naar beneden. Anders: een stap naar rechts. Gebruik <code>if</code>, <code>elif</code> en <code>else</code> in de <code>while</code>-lus.',
         example: 'while not at_exit():\n    if hole_right():\n        jump_right()\n    elif wall_right():\n        ...',
       },
       commands: ['while not at_exit():\n    ', 'if hole_right():\n    ', 'elif wall_right():\n    ', 'else:\n    ', 'jump_right()', 'move_down()', 'move_right()'],
@@ -601,7 +601,7 @@
     },
     {
       id: 'c15', chapter: 6, title: 'Rotsen beklimmen',
-      story: 'Grote rotsblokken versperren de weg. Kai moet er telkens op dezelfde manier overheen klimmen.',
+      story: 'Grote rotsblokken versperren de weg. Bob moet er telkens op dezelfde manier overheen klimmen.',
       goal: 'Raap de kristallen en bereik de uitgang. Bonus: <b>maximaal 10 regels</b> — maak je eigen functie!',
       concept: {
         title: 'Eigen functie met def',
@@ -650,7 +650,7 @@
     },
     {
       id: 'c31', chapter: 6, title: 'Het gebergte', challenge: true,
-      story: 'Drie bergen, maar op elke kaart zijn ze anders hoog. Kai moet zelf voelen hoe hoog hij moet klimmen.',
+      story: 'Drie bergen, maar op elke kaart zijn ze anders hoog. Bob moet zelf voelen hoe hoog hij moet klimmen.',
       goal: 'Raap de kristallen en bereik de uitgang op <b>alle 3 kaarten</b>. Bonus: <b>maximaal 9 regels</b>.',
       concept: {
         title: 'Functie met while erin',
@@ -660,7 +660,7 @@
       commands: ['def berg():\n    ', 'while wall_right():\n    ', 'while not wall_down():\n    ', 'move_up()', 'move_down()', 'move_right()', 'move_right(2)', 'berg()'],
       starter: '',
       maxLines: 9,
-      variantTip: 'laat Kai met <code>while</code> en sensoren voelen hoe hoog elke berg is.',
+      variantTip: 'laat Bob met <code>while</code> en sensoren voelen hoe hoog elke berg is.',
       hints: ['In de functie: klimmen met <code>while wall_right():</code>, dan <code>move_right(2)</code>, dan dalen met <code>while not wall_down():</code>, en nog 1 stap naar rechts.', 'Roep de functie 3 keer aan, bv. met een for-lus.'],
       maps: [mountains([1, 3, 2]), mountains([2, 2, 4]), mountains([3, 1, 1])],
     },

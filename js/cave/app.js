@@ -16,7 +16,7 @@
     'jump_right()': 'spring over het vakje rechts', 'jump_left()': 'spring over het vakje links',
     'wall_right()': 'is er rechts een muur?', 'wall_left()': 'is er links een muur?', 'wall_up()': 'is er boven een muur?', 'wall_down()': 'is er onder een muur?',
     'hole_right()': 'is er rechts een gat?', 'hole_left()': 'is er links een gat?', 'hole_up()': 'is er boven een gat?', 'hole_down()': 'is er onder een gat?',
-    'at_exit()': 'staat Kai op de uitgang?', 'distance_right()': 'hoeveel vakjes vrij naar rechts?', 'say("Hallo")': 'Kai zegt iets', 'print("Hallo")': 'schrijf tekst in de uitvoer',
+    'at_exit()': 'staat Bob op de uitgang?', 'distance_right()': 'hoeveel vakjes vrij naar rechts?', 'say("Hallo")': 'Bob zegt iets', 'print("Hallo")': 'schrijf tekst in de uitvoer',
   };
 
   const API_NAMES = ['move_right', 'move_left', 'move_up', 'move_down', 'jump_right', 'jump_left',
@@ -62,7 +62,7 @@
 
   function countAction() {
     actions++;
-    if (actions > MAX_ACTIONS) gameOver('Oneindige lus?', 'Kai heeft al meer dan ' + MAX_ACTIONS + ' stappen gezet. Stopt je lus wel ooit?');
+    if (actions > MAX_ACTIONS) gameOver('Oneindige lus?', 'Bob heeft al meer dan ' + MAX_ACTIONS + ' stappen gezet. Stopt je lus wel ooit?');
   }
 
   async function doSteps(dir, n) {
@@ -80,14 +80,14 @@
         renderer.animate('bump', from, res.to, ms * 1.5 + 150);
         await runner.wait(ms * 1.5 + 150);
         renderer.endAnim();
-        gameOver('Au, een muur!', 'Kai botste tegen een muur. Tel de vakjes nog eens na.');
+        gameOver('Au, een muur!', 'Bob botste tegen een muur. Tel de vakjes nog eens na.');
       } else {
         renderer.animate('fall', from, res.to, ms * 2 + 300);
         await runner.wait(ms * 2 + 300);
         renderer.endAnim();
         world.hero.x = res.to.x; world.hero.y = res.to.y;
         world.status = 'dead';
-        gameOver('Oei, in een gat gevallen!', 'Kai viel in een gat. Over een gat moet je springen met <code>jump_right()</code>.');
+        gameOver('Oei, in een gat gevallen!', 'Bob viel in een gat. Over een gat moet je springen met <code>jump_right()</code>.');
       }
     }
   }
@@ -106,7 +106,7 @@
       renderer.animate('bump', from, res.kind === 'bump' ? res.to : { x: from.x + (res.to.x - from.x) / 2, y: from.y + (res.to.y - from.y) / 2 }, ms + 150);
       await runner.wait(ms + 150);
       renderer.endAnim();
-      gameOver('Au, een muur!', res.kind === 'bump' ? 'Over een muur kan Kai niet springen.' : 'Kai zou tegen een muur landen.');
+      gameOver('Au, een muur!', res.kind === 'bump' ? 'Over een muur kan Bob niet springen.' : 'Bob zou tegen een muur landen.');
     } else {
       const a = { x: from.x, y: from.y };
       renderer.animate('fall', a, res.to, ms * 2 + 300);
@@ -115,7 +115,7 @@
       renderer.endAnim();
       world.hero.x = res.to.x; world.hero.y = res.to.y;
       world.status = 'dead';
-      gameOver('Oei, in een gat gevallen!', 'Kai landde midden in een gat. Spring je niet te ver?');
+      gameOver('Oei, in een gat gevallen!', 'Bob landde midden in een gat. Spring je niet te ver?');
     }
   }
 
@@ -264,10 +264,10 @@
     }
     const missing = world.left.size;
     if (!world.atExit()) {
-      return { ok: false, error: { title: 'Nog niet bij de uitgang', text: 'Je programma is klaar, maar Kai staat nog niet op de uitgang.' + (missing ? ' En er liggen nog ' + missing + ' kristal(len).' : '') } };
+      return { ok: false, error: { title: 'Nog niet bij de uitgang', text: 'Je programma is klaar, maar Bob staat nog niet op de uitgang.' + (missing ? ' En er liggen nog ' + missing + ' kristal(len).' : '') } };
     }
     if (missing) {
-      return { ok: false, error: { title: 'Kristallen vergeten', text: 'Kai is bij de uitgang, maar er ' + (missing === 1 ? 'ligt nog 1 kristal' : 'liggen nog ' + missing + ' kristallen') + '. Raap ze allemaal op!' } };
+      return { ok: false, error: { title: 'Kristallen vergeten', text: 'Bob is bij de uitgang, maar er ' + (missing === 1 ? 'ligt nog 1 kristal' : 'liggen nog ' + missing + ' kristallen') + '. Raap ze allemaal op!' } };
     }
     return { ok: true };
   }
@@ -284,7 +284,7 @@
       editor.markErrorLine(warns[0].line);
       return;
     }
-    UI.showMessage($('message'), 'info', '▶ Kai voert je code uit…');
+    UI.showMessage($('message'), 'info', '▶ Bob voert je code uit…');
     setRunning(true);
     let result = null;
     try {
@@ -309,7 +309,7 @@
     }
     const e = result.error;
     if (level.maps.length > 1 && result.variant > 0) {
-      e.text = '<b>Op kaart ' + (result.variant + 1) + '</b> lukte het niet. ' + e.text + ' Je code moet op elke kaart werken: ' + (level.variantTip || 'laat Kai zelf kijken met <code>if</code> of <code>while</code>.');
+      e.text = '<b>Op kaart ' + (result.variant + 1) + '</b> lukte het niet. ' + e.text + ' Je code moet op elke kaart werken: ' + (level.variantTip || 'laat Bob zelf kijken met <code>if</code> of <code>while</code>.');
     }
     UI.showError($('message'), e);
     if (e.line) editor.markErrorLine(e.line);
@@ -327,7 +327,7 @@
     UI.showModal({
       icon: bonus ? '🏆' : '🎉',
       title: 'Level gehaald!',
-      html: '<p class="result-line done">✔ Kai is bij de uitgang' + (world.totalCrystals ? ' met alle kristallen' : '') + '.</p>' +
+      html: '<p class="result-line done">✔ Bob is bij de uitgang' + (world.totalCrystals ? ' met alle kristallen' : '') + '.</p>' +
         '<p class="result-line ' + (bonus ? 'done' : 'todo') + '">' + (bonus ? '★ Bonus: je gebruikte maar ' + lines + ' regel' + (lines === 1 ? '' : 's') + ' (max. ' + level.maxLines + ').' :
           '☆ Bonus: je gebruikte ' + lines + ' regels. Lukt het met maximaal ' + level.maxLines + '?') + '</p>',
       buttons: [

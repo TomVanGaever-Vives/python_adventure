@@ -44,7 +44,7 @@
 
     isWall(x, y) { return this.cell(x, y) === '#'; }
     isHole(x, y) { return this.cell(x, y) === 'O'; }
-    /** Aantal vakjes dat Kai in een richting kan lopen tot een muur of gat. */
+    /** Aantal vakjes dat Bob in een richting kan lopen tot een muur of gat. */
     distance(dir) {
       const d = DIRS[dir];
       let n = 0, x = this.hero.x + d[0], y = this.hero.y + d[1];
